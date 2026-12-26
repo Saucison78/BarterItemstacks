@@ -1,3 +1,7 @@
+All rights and credits reserved to xvotex
+
+https://sp-mod.com/user/92651/xvotex
+
 The mod allows changing the maximum stack size for items. And a little more…
 
 Now allows modifying the following item parameters:
